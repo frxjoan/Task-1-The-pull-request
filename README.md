@@ -12,9 +12,10 @@ If you use WSL with Docker Desktop, start Docker Desktop on Windows before runni
 
 ## Environment verification
 
-Run the following command from the directory containing the setup script:
+From the root of the `holbertonschool-devops-formation` repository, run:
 
 ```bash
+cd devops_culture_git
 bash check-setup.sh
 ```
 
